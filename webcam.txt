@@ -1,0 +1,2117 @@
+#EXTM3U
+#EXTINF:-1 group-title="Австрия  🇦🇹",Австрия - Saalbach TV
+https://livestream.saalbach.com/SaalbachTV/SaalbachTV_LiveStream.stream/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия 🇧🇷",Бразилия 1
+http://cameras.interaviation.com.br/camera01/interaviation1.m3u8
+#EXTINF:-1 group-title="Бразилия 🇧🇷",Бразилия 2
+http://cameras.interaviation.com.br/camera02/interaviation2.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Abergynolwyn
+http://maybach.railcam.co.uk/Abergynolwyn_68473/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Bishops Lydeard Station
+http://maybach.railcam.co.uk:80/BishopsLydeard_59234/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Blue Anchor Station
+http://maybach.railcam.co.uk:80/BlueAnchor_68938/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Buckfastleigh
+http://maybach.railcam.co.uk/Buckfastleigh_68389/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Corfe Station
+http://maybach.railcam.co.uk:80/Corfe_14435/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Cramlington
+https://maybach.railcam.co.uk/Cramlington_54382/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crewe
+https://maybach.railcam.co.uk/Crewe2_16754/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crewe 2
+https://paxman.railcam.co.uk/Crewe3_13496/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crowcombe
+https://maybach.railcam.co.uk/Crowcombe_72940/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crowcombe Station
+http://maybach.railcam.co.uk/Crowcombe_72940/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Dawlish
+http://camsecure.co/HLS/dawlish.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Dawlish
+https://camsecure.co/HLS/dawlish.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Flitwick
+https://maybach.railcam.co.uk/Flitwick_99123/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Glyndyfrdwy
+http://maybach.railcam.co.uk/Glyndyfrdwy_389573/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Groom bridge
+http://maybach.railcam.co.uk/Groombridge_20182/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Harlyn
+https://cams.cdn-surfline.com/cdn-int/uk-harlyn/chunklist.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Hebden
+https://maybach.railcam.co.uk/Hebden_41043/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Hensall
+https://maybach.railcam.co.uk/Hensall_12532/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Kidderminster 2
+http://89.16.164.68:80/SVR-Kidderminster-C2_094871/index.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Minehead Station
+http://maybach.railcam.co.uk:80/Minehead_05286/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Orton Mere
+http://maybach.railcam.co.uk/NVR-Orton-Mere_39273/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Ribblehead
+https://paxman.railcam.co.uk/Ribblehead_Viaduct/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Sagress Holidays
+http://camsecure.co/HLS/sagressholidays.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Salcombe
+http://camsecure.co/HLS/salcombeyc.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Salcombe
+https://camsecure.co/HLS/salcombeyc.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Shrewsbury
+https://paxman.railcam.co.uk/Shrewsbury_10933/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Swanage Station
+http://maybach.railcam.co.uk:80/Swanage_43965/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Torquay
+http://camsecure.co/HLS/boatq1.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Torquay
+https://camsecure.co/HLS/boatq.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Wansford
+http://paxman.railcam.co.uk/NVR-Wansford_83969/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Weather
+http://89.16.164.69/weather/index.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Weather
+http://89.16.164.69/weather/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Westward
+http://camsecure.co/HLS/westho.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Westward
+https://camsecure.co/HLS/westho.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Williton Station
+http://maybach.railcam.co.uk:80/Williton1_17337/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Williton Station 2
+http://maybach.railcam.co.uk/Williton2_84721/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Binz 1
+http://cam01.binz-kabel.de/cam1/960.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Binz 2
+http://cam01.binz-kabel.de/cam2/960.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Groemitz
+http://osltv.stream24.net/osltv1/_definst_/mp4:groemitz.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Sokol 4
+http://tdt.shmhost.net/falke4/livestream.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Vogel
+http://vogelkamera2.dyndns.tv/hls/live.stream.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург
+http://stream-5gw.1000eyes.de/cupertino/hamDDFB28.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург 2
+http://stream-5gw.1000eyes.de/cupertino/hamDDFBCE.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург 3
+http://stream-5gw.1000eyes.de/cupertino/hamDDD79C.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург 4
+http://stream-5gw.1000eyes.de/cupertino/hamDD9CCF.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 2
+http://stream-5gw.1000eyes.de:1935/cupertino/dus5abb.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 3
+http://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 4
+http://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 5
+http://stream-5gw.1000eyes.de:1935/cupertino/dused0c.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Кельн/Бонн 1
+http://stream-5gw.1000eyes.de/cupertino/cgn06B1E8.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Кельн/Бонн 2
+http://stream-5gw.1000eyes.de/cupertino/cgn2C70DD.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Кельн/Бонн 3
+http://stream-5gw.1000eyes.de/cupertino/cgn4463E1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Германия 4
+http://tdt.shmhost.net/geist/livestream.m3u8
+#EXTINF:-1 group-title="Израиль 🇮🇱",Израиль - Стена Плача 2
+https://cdn.cast-tv.com/23595/Live_Kotel1_ABR/23595/Live_Kotel1_4K_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Израиль 🇮🇱",Израиль - Стена Плача 3
+https://cdn.cast-tv.com/23595/Live_Kotel2_ABR/23595/Live_Kotel2_4K_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Испания 🇪🇸",Испания 9
+https://5b8d2cbe62ad6.streamlock.net/live/spanje.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Италия 🇮🇹",Италия 8
+https://kadath.ivotv.it/reteivo/aviocam1/chunks.m3u8
+#EXTINF:-1 group-title="Казахстан 🇰🇿",Нур-Султан - ТРЦ Хан Шатыр
+http://92.46.108.21:1934/rtplive/_definst_/camera1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан 🇰🇿",Нур-Султан - ТРЦ Хан Шатыр 2
+http://92.46.108.21:1934/rtplive/_definst_/camera2.stream/playlist.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 10
+https://camera.ihlas.kg/stream/cam15/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 12
+https://camera.ihlas.kg/stream/cam12/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 2
+http://213.145.131.243/cam2/stream.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 3
+https://camera.ihlas.kg/stream/cam13/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 4
+https://camera.ihlas.kg/stream/cam14/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 7
+https://camera.ihlas.kg/stream/cam5/index.m3u8
+#EXTINF:-1 group-title="Литва 🇱🇹",Игналина
+http://ignet.lt:8888/live/test/index.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",1
+http://streaming1.neotel.net.mk:8080/hls/gradsko_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",3
+http://streaming1.neotel.net.mk:8080/hls/gevgelija_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",3
+http://streaming1.neotel.net.mk:8080/hls/tetovo_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",4
+http://streaming1.neotel.net.mk:8080/hls/zelino_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",5
+http://streaming1.neotel.net.mk:8080/hls/demir_kapija_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",6
+http://streaming1.neotel.net.mk:8080/hls/medzitlija.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",7
+http://streaming1.neotel.net.mk:8080/hls/glumovo_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",7
+http://streaming1.neotel.net.mk:8080/hls/gradsko_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",8
+http://streaming1.neotel.net.mk:8080/hls/demir_kapija_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",8
+http://streaming1.neotel.net.mk:8080/hls/gevgelija_1.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",1
+http://5b8d2cbe62ad6.streamlock.net:1935/live/eernewoude.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",10
+https://5d881567b7568.streamlock.net/live/Slechtvalk1Buiten.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",13
+https://5d881567b7568.streamlock.net/live/Torenvalk3.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",14
+https://5d881567b7568.streamlock.net/live/Kerkuil1Buiten.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",17
+https://5b8d2cbe62ad6.streamlock.net/live/vlissingen4.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",3
+https://5d881567b7568.streamlock.net/live/Steenuil2Binnen.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",4
+http://58c2eaf76046f.streamlock.net:1935/depiraat/livestream.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",4
+https://58c2eaf76046f.streamlock.net/depiraat/livestream.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",2
+http://stream.elblag.net:18080/kim/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",4
+https://stream.mazury24.eu/mosir-elblag/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",7
+http://k-rz.pl/HLS/pomnik.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",10
+https://stream.arkomnet.eu/TSMetalWG/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",11
+https://stream.arkomnet.eu/cisiec/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",14
+http://stream.elblag.net:18080/mosir/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",15
+https://stream.arkomnet.eu/ciecina/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",16
+https://stream.arkomnet.eu/zabnica/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",17
+https://stream.arkomnet.eu/juszczyna/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",18
+https://stream.arkomnet.eu/wgjaz/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",28
+http://live.kamera24.pl/umolawa/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",35
+https://stream.arkomnet.eu/bacowka_gawel/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Lipowa
+http://91.224.104.112:8181/lipowa/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Rysianka
+https://mcam.xyz/rysianka2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Rysianka
+http://91.224.104.112:80/rysianka2/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Slowik Ski
+http://91.224.104.112:8181/xxx_wyciag_II/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Slowik Ski 2
+http://91.224.104.112/xxx_wyciag_III/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Ujsoly
+http://91.224.104.112:80/ujsoly/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Widok
+http://91.224.104.112:80/wgwidok/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Аэропорт 10
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek2.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Аэропорт 11
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek1.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Аэропорт 9
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek3.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 1
+http://abkvideo1.orionnet.online/cam796/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 10
+http://abkvideo1.orionnet.online/cam805/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 11
+http://abkvideo1.orionnet.online/cam923/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 12
+http://abkvideo1.orionnet.online/cam924/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 13
+http://abkvideo1.orionnet.online/cam925/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 14
+http://abkvideo1.orionnet.online/cam926/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 15
+http://abkvideo1.orionnet.online/cam941/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 16
+http://abkvideo1.orionnet.online/cam1553/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 17
+http://abkvideo1.orionnet.online/cam1554/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 18
+http://abkvideo1.orionnet.online/cam2938/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 19
+http://abkvideo1.orionnet.online/cam2939/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 2
+http://abkvideo1.orionnet.online/cam797/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 3
+http://abkvideo1.orionnet.online/cam798/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 4
+http://abkvideo1.orionnet.online/cam799/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 5
+http://abkvideo1.orionnet.online/cam800/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 6
+http://abkvideo1.orionnet.online/cam802/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 7
+http://abkvideo1.orionnet.online/cam801/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 8
+http://abkvideo1.orionnet.online/cam803/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 9
+http://abkvideo1.orionnet.online/cam804/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 2
+http://murmansk-online.ru:8080/apatity_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 3
+http://murmansk-online.ru:8080/apatity_fontan/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 4
+http://murmansk-online.ru:8080/apatity_zal1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 5
+http://murmansk-online.ru:8080/apatity_zal/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 5
+http://murmansk-online.ru:8080/apatity_perekr1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 6
+http://murmansk-online.ru:8080/apatity_geologov/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 3
+http://bm.isc.irk.ru:8085/hls/st3.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 4
+http://bm.isc.irk.ru:8085/hls/st4.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 5
+http://bm.isc.irk.ru:8085/hls/st5.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 6
+http://bm.isc.irk.ru:8085/hls/st6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 7
+http://bm.isc.irk.ru:8085/hls/st7.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 8
+http://bm.isc.irk.ru:8085/hls/st8.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 10
+http://bm.isc.irk.ru:8085/hls/st12.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 11
+http://bm.isc.irk.ru:8085/hls/st13.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 1
+http://irkvideo1.orionnet.online/cam2476/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 2
+http://irkvideo1.orionnet.online/cam2445/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 3
+http://irkvideo1.orionnet.online/cam2888/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 4
+http://irkvideo1.orionnet.online/cam2889/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 5
+http://irkvideo1.orionnet.online/cam5063/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 1
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel1/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 2
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel2/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 3
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel4/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 4
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel5/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 5
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel3/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 1
+https://camera.mxc.ru/hls/cam92/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 2
+https://camera.mxc.ru/hls/cam91/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 3
+https://camera.mxc.ru/hls/cam93/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 4
+https://camera.mxc.ru/hls/cam95/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 5
+https://camera.mxc.ru/hls/cam94/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 6
+https://camera.mxc.ru/hls/cam96/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 7
+https://camera.mxc.ru/hls/cam97/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 8
+https://camera.mxc.ru/hls/cam98/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 9
+https://camera.mxc.ru/hls/cam99/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 10
+https://camera.mxc.ru/hls/cam101/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 11
+https://camera.mxc.ru/hls/cam100/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 12
+https://camera.mxc.ru/hls/cam102/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 1
+http://city.vtvn.ru:88/hls_65_4/stream_65_4.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 10
+http://city.vtvn.ru:88/hls_65_13/stream_65_13.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 11
+http://city.vtvn.ru:88/hls_65_14/stream_65_14.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 12
+http://city.vtvn.ru:88/hls_65_15/stream_65_15.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 13
+http://city.vtvn.ru:88/hls_65_16/stream_65_16.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 14
+http://city.vtvn.ru:88/hls_65_17/stream_65_17.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 15
+http://city.vtvn.ru:88/hls_65_19/stream_65_19.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 16
+http://city.vtvn.ru:88/hls_65_20/stream_65_20.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 17
+http://city.vtvn.ru:88/hls_65_21/stream_65_21.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 18
+http://city.vtvn.ru:88/hls_65_22/stream_65_22.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 19
+http://city.vtvn.ru:88/hls_65_24/stream_65_24.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 2
+http://city.vtvn.ru:88/hls_65_5/stream_65_5.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 20
+http://city.vtvn.ru:88/hls_65_25/stream_65_25.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 21
+http://city.vtvn.ru:88/hls_65_26/stream_65_26.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 22
+http://city.vtvn.ru:88/hls_65_27/stream_65_27.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 25
+http://city.vtvn.ru:88/hls_65_31/stream_65_31.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 26
+http://city.vtvn.ru:88/hls_65_30/stream_65_30.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 27
+http://city.vtvn.ru:88/hls_65_32/stream_65_32.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 28
+http://city.vtvn.ru:88/hls_65_34/stream_65_34.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 29
+http://city.vtvn.ru:88/hls_65_35/stream_65_35.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 3
+http://city.vtvn.ru:88/hls_65_6/stream_65_6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 30
+http://city.vtvn.ru:88/hls_65_36/stream_65_36.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 31
+http://city.vtvn.ru:88/hls_65_129/stream_65_129.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 31
+http://city.vtvn.ru:88/hls_65_131/stream_65_131.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 33
+http://city.vtvn.ru:88/hls_65_130/stream_65_130.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 36
+http://city.vtvn.ru:88/hls_65_135/stream_65_135.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 37
+http://city.vtvn.ru:88/hls_65_141/stream_65_141.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 38
+http://city.vtvn.ru:88/hls_65_142/stream_65_142.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 39
+http://city.vtvn.ru:88/hls_65_190/stream_65_190.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 40
+http://city.vtvn.ru:88/hls_65_191/stream_65_191.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 41
+http://city.vtvn.ru:88/hls_65_192/stream_65_192.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 45
+http://city.vtvn.ru:88/hls_65_197/stream_65_197.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 6
+http://city.vtvn.ru:88/hls_65_9/stream_65_9.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 9
+http://city.vtvn.ru:88/hls_65_12/stream_65_12.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 1
+http://gaj-pobeda.camsh.gts.tv/hls/gaj-voichenko.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 4
+http://gaj-krug.camsh.gts.tv/hls/gaj-krug.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 4
+http://gaj-pobeda.camsh.gts.tv/hls/gaj-pobeda.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 5
+http://gaj-tanki.camsh.gts.tv/hls/gaj-tanki.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Глазов 1
+http://91.210.192.74:8081/hls/8039/1b21ce36ef884d0521b0/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Глазов 2
+http://91.210.192.74:8081/hls/192502/96005cb302ad71f01749/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Глазов 3
+http://91.210.192.74:8081/hls/340/46c4cd4aae2a82b0f44f/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Евпатория 15
+http://185.26.218.199:8082/Centr-112/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 3
+http://195.110.52.71/cam3/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 4
+http://195.110.52.71/cam5/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 7
+http://195.110.52.71/cam8/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 8
+http://195.110.52.71/cam9/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 1
+http://31.131.80.2:8080/d16c8e89-0ca1-4c5c-ad84-f657f93fb5ef/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 2
+http://31.131.80.2:8080/a502c4d9-d320-4007-a03a-95158cd0ff34/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 3
+http://31.131.80.2:8080/Polevskoj.Karla.Marksa.6a-b863fadf8b/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 4
+http://31.131.80.2:8080/Polevskoj.2mkr-36bb48610c/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 5
+http://31.131.80.2:8080/7e7cb479-4f36-4ebf-9177-f1fea1050d8d/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург_Верхняя Пышма 3
+http://31.131.80.2:8080/c6375ebf-9804-47e6-983a-97711a213ced/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 1
+http://streamer-01.kamensktel.ru:8080/hls/382301/ad821cf32826a18dd60f/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 2
+http://78.139.78.106:8080/hls/3849/30aef21385b0c2fe006e/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 3
+http://78.139.78.106:8080/hls/3674/3816e1b1e92deed01a13/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 5
+http://78.139.78.106:8080/hls/3851/f45c989e7fb7abfd9ad8/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 6
+http://78.139.78.106:8080/hls/3845/8216a419a83adc0fc9bd/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 7
+http://78.139.78.106:8080/hls/3652/dbe4fdd4c5d98cb5b638/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 8
+http://78.139.78.106:8080/hls/3655/052d803f907e20ef8cc4/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 9
+http://78.139.78.106:8080/hls/135843/9e5677c0857f6c121371/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 10
+http://78.139.78.106:8080/hls/3668/8dbe225c7c43210946a9/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 1
+http://cdn.universmotri.ru/ipcam/cam34.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 2
+http://cdn.universmotri.ru/ipcam/cam37.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 3
+http://cdn.universmotri.ru/ipcam/cam32.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 4
+http://cdn.universmotri.ru/ipcam/cam36.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 1
+http://flussonic.king-online.ru/camera01/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 2
+http://flussonic.king-online.ru/camera02/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 3
+http://flussonic.king-online.ru/camera04/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 4
+http://flussonic.king-online.ru/camera07/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 1
+https://flussonic.kirzhachtelecom.ru/Bolnica/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 2
+https://flussonic.kirzhachtelecom.ru/Selevanovo/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 3
+https://flussonic.kirzhachtelecom.ru/alenino01/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 4
+https://flussonic.kirzhachtelecom.ru/avtomir/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 5
+https://flussonic.kirzhachtelecom.ru/zareche/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 7
+https://flussonic.kirzhachtelecom.ru/alenino02/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск - Бобровый Лог 1
+http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск - Бобровый Лог 3
+http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск - Бобровый Лог 4
+http://62.213.36.148:1935/live/kkd2-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск 14
+http://irkvideo1.orionnet.online/cam2893/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск 15
+http://irkvideo1.orionnet.online/cam3042/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 1
+http://85.208.223.248:8081/l12/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 2
+http://85.208.223.248:8081/st7/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 3
+http://85.208.223.248:8081/16a/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 4
+http://85.208.223.248:8081/gbd/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 6
+http://85.208.223.248:8081/sv4/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 8
+http://85.208.223.248:8081/ps/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Минусинск 1
+http://abkvideo1.orionnet.online/cam5042/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Минусинск 2
+http://abkvideo1.orionnet.online/cam1481/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 1
+http://193.106.94.142:8080/shkola2-1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 10
+http://193.106.94.142:8080/shkola2-7/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 11
+http://193.106.94.142:8080/shkola2-8/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 12
+http://193.106.94.142:8080/shkola2-9/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 13
+http://193.106.94.142:8080/shkola2-10/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 2
+http://193.106.94.142:8080/shkola2-11/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 3
+http://193.106.94.142:8080/shkola2-12/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 4
+http://193.106.94.142:8080/shkola2-13/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 5
+http://193.106.94.142:8080/shkola2-14/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 6
+http://193.106.94.142:8080/shkola2-2/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 7
+http://193.106.94.142:8080/shkola2-4/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 8
+http://193.106.94.142:8080/shkola2-5/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 9
+http://193.106.94.142:8080/shkola2-6/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 1
+http://57820f09e94a7.streamlock.net/live/Metropolia3.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 11
+http://553dc34944e34.streamlock.net/ingrad/Tumensky3.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 14
+http://cameras.inetcom.ru/hls/camera12_3.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 15
+http://cameras.inetcom.ru/hls/camera12_4.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 16
+http://cameras.inetcom.ru/hls/camera12_5.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 17
+http://cameras.inetcom.ru/hls/camera12_6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 18
+http://cameras.inetcom.ru/hls/camera12_7.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 19
+http://cameras.inetcom.ru/hls/camera12_8.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 20
+http://cameras.inetcom.ru/hls/camera12_10.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 21
+http://cameras.inetcom.ru/hls/camera12_11.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 22
+http://cameras.inetcom.ru/hls/camera12_13.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 24
+http://57820f09e94a7.streamlock.net/live/Setun.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 3
+http://57820f09e94a7.streamlock.net/live/Vidnoe7.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 30
+http://57820f09e94a7.streamlock.net/live/Metropolia1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 5
+http://57820f09e94a7.streamlock.net/live/Vidnoe4.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 6
+http://57820f09e94a7.streamlock.net/live/Metropolia2.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 7
+http://cameras.inetcom.ru/hls/camera12_1.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 8
+http://cameras.inetcom.ru/hls/camera12_2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мурманск 5
+http://murmansk-online.ru:8080/nstar/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 1
+http://cam.indikom.ru/1/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 10
+http://cam.indikom.ru/12/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 12
+http://cam.indikom.ru/14/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 13
+http://cam.indikom.ru/15/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 14
+http://cam.indikom.ru/16/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 16
+http://cam.indikom.ru/23/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 18
+http://cam.indikom.ru/26/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 2
+http://cam.indikom.ru/2/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 20
+http://cam.indikom.ru/28/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 21
+http://cam.indikom.ru/29/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 22
+http://cam.indikom.ru/32/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 26
+http://cam.indikom.ru/37/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 28
+http://cam.indikom.ru/40/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 29
+http://cam.indikom.ru/42/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 3
+http://cam.indikom.ru/3/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 36
+http://cam.indikom.ru/53/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 37
+http://cam.indikom.ru/54/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 38
+http://cam.indikom.ru/55/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 39
+http://cam.indikom.ru/56/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 40
+http://cam.indikom.ru/57/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 41
+http://cam.indikom.ru/58/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 43
+http://cam.indikom.ru/59/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 45
+http://cam.indikom.ru/62/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 46
+http://cam.indikom.ru/63/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 47
+http://cam.indikom.ru/64/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 48
+http://cam.indikom.ru/65/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 5
+http://cam.indikom.ru/5/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 6
+http://cam.indikom.ru/6/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 8
+http://cam.indikom.ru/10/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 1
+http://cam.sibmf.ru:8081/hls/123684/1157313fa8717cdda7cb/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 2
+http://cam.sibmf.ru:8081/hls/122754/1d882e4eef0d5b7dad13/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 4
+https://cam.sibmf.ru:18080/hls/122757/bde5deadb3cb8b77bb34/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 5
+http://91.211.56.203:8081/sibmf/sport/chunks.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 1
+http://city.vtvn.ru:88/hls_65_131/stream_65_131.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 2
+http://city.vtvn.ru:88/hls_65_142/stream_65_142.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 3
+http://city.vtvn.ru:88/hls_65_135/stream_65_135.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 7
+http://city.vtvn.ru:88/hls_65_141/stream_65_141.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 8
+http://city.vtvn.ru:88/hls_65_129/stream_65_129.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Озерск 4
+https://ozersk.fpst.ru:18080/hls/210/e8d065fb217ef9ba6128/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Озерск 6
+https://ozersk.fpst.ru:18080/hls/208/e0f4564a272570b23bd9/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 1
+http://kljuch.camsh.orsk.ru/hls/kljuch.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 10
+http://vasnetcova.camsh.orsk.ru/hls/vasnetcova.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 13
+http://komsomolskaya.camsh.orsk.ru/hls/komsomolskaya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 16
+http://televyshka.camsh.orsk.ru/hls/televyshka.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 17
+http://vizazh.camsh.orsk.ru/hls/vizazh.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 18
+http://lenkom.camsh.orsk.ru/hls/lenkom.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 19
+http://tagilskaya.camsh.orsk.ru/hls/tagilskaya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 21
+http://camsh.orsk.ru/hls/banya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 22
+http://central-park.camsh.orsk.ru/hls/central-park.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 23
+http://avangard2.camsh.orsk.ru/hls/avangard2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 3
+http://avangard.camsh.orsk.ru/hls/avangard.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 4
+http://suvorova.camsh.orsk.ru/hls/suvorova.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 5
+http://mira-kramatorskaya.camsh.orsk.ru/hls/mira-kramatorskaya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 6
+http://shevchenko2.camsh.orsk.ru/hls/shevchenko2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 7
+http://shevchenko.camsh.orsk.ru/hls/shevchenko.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 8
+http://ctc.camsh.orsk.ru/hls/ctc.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Остафьево 1
+http://stream.ostafyevomuseum.ru/cam2/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Остафьево 2
+http://stream.ostafyevomuseum.ru/cam1/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Парк Поспелова
+http://hls.kts42.ru:45125/pospelova/tracks-v1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Санкт-Петербург 3
+http://crm.eid.spb.ru/streams2/kudrovosadik/s.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Санкт-Петербург 4
+http://crm.eid.spb.ru/streams2/kudrovo4/s.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Санкт-Петербург 6
+http://crm.eid.spb.ru/streams2/kudrovo1/s.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 1
+http://hls.all-sbor.net/hls/cam1/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 2
+http://hls.all-sbor.net/hls/cam3/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 3
+http://hls.all-sbor.net/hls/cam4/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 4
+http://hls.all-sbor.net/hls/cam5/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 5
+http://hls.all-sbor.net/hls/cam7/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 6
+http://hls.all-sbor.net/hls/cam8/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 7
+http://hls.all-sbor.net/hls/cam9/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сочи -  Адлер
+https://fl.tvintel.info:8443/mix-avtomobilist-ptz/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сочи -  Альпийская 27 Горы
+https://fl.tvintel.info:8443/mix-alpiyskaya27/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 1
+http://stream.telko.ru/Rogog17_Cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 10
+http://stream.telko.ru/Tuhach_30_5_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 11
+http://stream.telko.ru/Tuhach_26_2_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 13
+http://stream.telko.ru/Tuhach_26_3_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 14
+http://stream.telko.ru/Tuhach_26_3_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 15
+http://stream.telko.ru/Tuhach_26_4_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 16
+http://stream.telko.ru/Tuhach_30_5_cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 17
+http://stream.telko.ru/Tuhach_30_2_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 18
+http://stream.telko.ru/Tuhach_30_1_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 19
+http://stream.telko.ru/Tuhach_26_2_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 2
+http://stream.telko.ru/Rogog17_Cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 20
+http://stream.telko.ru/Tuhach_30_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 21
+http://stream.telko.ru/Tuhach_26_4_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 22
+http://stream.telko.ru/Tuhach_28_9_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 23
+http://stream.telko.ru/Tuhach_28_9_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 3
+http://stream.telko.ru/Rogog17_Cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 4
+http://stream.telko.ru/rollerpark_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 6
+http://stream.telko.ru/rollerpark_cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 7
+http://stream.telko.ru/Tuhach_30_12_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 8
+http://stream.telko.ru/Tuh30_6cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 9
+http://stream.telko.ru/Tuh30_6cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тихорецк 1
+http://stream.ttnet.ru/cam_rst.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тихорецк 3
+http://stream.ttnet.ru/cam_rr.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тольятти 1
+https://webcamsbuildpool.tltsu.ru/cam0/cam0.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тольятти 2
+https://webcamsbuildpool.tltsu.ru/cam1/cam1.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Перекресток пр Ленина
+http://cdn08.vtomske.ru/hls/stream1.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Площадь Южная
+http://cdn08.vtomske.ru/hls/stream6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Река Томь
+http://cdn08.vtomske.ru/hls/stream9.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Река Томь 2
+http://cdn08.vtomske.ru/hls/stream2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 1
+http://tv.t-tk.ru/ostanovka_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 1
+http://tv.t-tk.ru/cam_vokzal/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 13
+http://tv.t-tk.ru/atrium2/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 14
+http://tv.t-tk.ru/1412/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 15
+http://tv.t-tk.ru/lenina_2/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 2
+http://tv.t-tk.ru/cam_fontan_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 3
+http://tv.t-tk.ru/lenina_128/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 4
+http://tv.t-tk.ru/cam_mn_yasla/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 5
+http://tv.t-tk.ru/1413/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 8
+http://tv.t-tk.ru/cam_gimnaziya_stek/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун-ул.Ленина.Центр
+http://tv.t-tk.ru/cam_ul_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 1
+http://stream.trafjam.ru/cam3_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 2
+http://stream.trafjam.ru/cam6_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 4
+http://stream.trafjam.ru/cam11_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 5
+http://stream.trafjam.ru/cam8_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 1
+http://cc-stream-01.uilim.ru/cam-dk-najmusina/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 2
+http://cc-stream-01.uilim.ru/cam-dominion/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 3
+http://cc-stream-01.uilim.ru/cam-naymushina-2b/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 4
+http://cc-stream-01.uilim.ru/cam-mira-68/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 5
+http://cc-stream-01.uilim.ru/cam-mira-17-obzornaa/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 6
+https://cc-stream-01.uilim.ru/cam-dimitrova-13/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 7
+https://cc-stream-01.uilim.ru/cam-40-let-pobedy-9/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 8
+https://cc-stream-01.uilim.ru/cam-dom-torgovli/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 1
+https://restreamer.simdev.ru/ab4b9ca61a3e8709/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 11
+https://restreamer.simdev.ru/f9548feafb6c86a8/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 12
+https://restreamer.simdev.ru/6bd3e3c450f87571/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 13
+https://restreamer.simdev.ru/284b7c0c38454d0a/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 8
+https://restreamer.simdev.ru/11e2cb5477c865dd/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усинск 1
+http://dvr.usinsknet.ru:8081/hls/719/6e03633449373fdf614c/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усинск 2
+http://dvr.usinsknet.ru:8081/hls/611/fcd213f04a80a7bab226/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усинск 3
+http://dvr.usinsknet.ru:8081/hls/716/eb2c2d5b05e93ba125ef/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 1
+http://cc-stream-01.uilim.ru/cam-dk-najmusina/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 2
+http://cc-stream-01.uilim.ru/cam-dominion/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 3
+http://cc-stream-01.uilim.ru/cam-naymushina-2b/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 4
+http://cc-stream-01.uilim.ru/cam-mira-68/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 5
+http://cc-stream-01.uilim.ru/cam-mira-17-obzornaa/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 6
+https://cc-stream-01.uilim.ru/cam-dimitrova-13/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 7
+https://cc-stream-01.uilim.ru/cam-40-let-pobedy-9/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 8
+https://cc-stream-01.uilim.ru/cam-dom-torgovli/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 1
+http://live.cmirit.ru:1935/live/rvi4_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 11
+http://live.cmirit.ru:1935/live/kolhryn_640x360.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 13
+http://live.cmirit.ru:1935/live/smart2_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 15
+http://live.cmirit.ru:1935/live/smart12_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 16
+http://live.cmirit.ru:1935/live/axis5_1280x720.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 18
+http://live.cmirit.ru:1935/live/rvi2_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 2
+http://live.cmirit.ru:1935/live/smart1_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 4
+http://live.cmirit.ru:1935/live/smart3_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 5
+http://live.cmirit.ru:1935/live/smart10_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 6
+http://live.cmirit.ru:1935/live/rvi1_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 7
+http://live.cmirit.ru:1935/live/rvi3_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Шарыпово
+http://91.211.56.203:8081/sibmf/sharipovo/chunks.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",1
+http://media.ercis.ro:9999/decanatbacau11/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",10
+http://media.ercis.ro:9999/roman/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",11
+http://media.ercis.ro:9999/raducaneni1/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",2
+http://media.ercis.ro:9999/solonetunou1/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",4
+http://media.ercis.ro:9999/cacica/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",5
+http://media.ercis.ro:9999/halaucesti/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",6
+http://media.ercis.ro:9999/gher/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",7
+http://media.ercis.ro:9999/iasisfanton/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",8
+http://media.ercis.ro:9999/iasicatedrala/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",9
+http://media.ercis.ro:9999/amdis/playlist.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 1
+https://streamer.devnet.rs/hls/trgrepublike.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 11
+https://streamer.devnet.rs/hls/takovska.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 12
+https://streamer.devnet.rs/hls/bogoslovija.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 13
+https://streamer.devnet.rs/hls/opstinanbg.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 14
+https://streamer.devnet.rs/hls/genex.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 15
+https://streamer.devnet.rs/hls/zeleznicka.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 16
+https://streamer.devnet.rs/hls/despotastefana.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 17
+https://streamer.devnet.rs/hls/vuk.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 2
+https://streamer.devnet.rs/hls/gazela.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 3
+https://streamer.devnet.rs/hls/pancevac.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 4
+https://streamer.devnet.rs/hls/ada.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 5
+https://streamer.devnet.rs/hls/pupina.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 6
+https://streamer.devnet.rs/hls/autokomanda.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 7
+https://streamer.devnet.rs/hls/gagarina.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 8
+https://streamer.devnet.rs/hls/slavija.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 9
+https://streamer.devnet.rs/hls/trgnikole.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",1
+http://stream.kukaj.se/stream/1/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",11
+http://stream.kukaj.se/stream/11/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",12
+http://stream.kukaj.se/stream/12/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",15
+http://stream.kukaj.se/stream/15/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",17
+http://stream.kukaj.se/stream/17/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",18
+http://stream.kukaj.se/stream/18/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",2
+http://stream.kukaj.se/stream/2/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",20
+http://stream.kukaj.se/stream/20/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",23
+http://stream.profi-net.sk:1935/tmr/STREAM32.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",24
+https://kukaj.profi-net.sk/live/PLAMIENKA1.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",25
+https://kukaj.profi-net.sk/live/BOCIANY_BESENOVA_4K.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",26
+https://kukaj.profi-net.sk/livetrans/KUVIK1.stream_aac/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",27
+http://stream.profi-net.sk:1935/tmr/STREAM33.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",29
+http://stream.profi-net.sk:1935/tmr/STREAM31.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",30
+http://stream.profi-net.sk:1935/tmr/STREAM43.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",32
+http://stream.profi-net.sk:1935/tmr//STREAM29.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",33
+http://kukaj.profi-net.sk:1935/live/PLAMIENKA2.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",34
+http://stream.profi-net.sk:1935/tmr/STREAM3.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",35
+http://parksnow.zivekamery.sk:1935/donovaly/DONOVALY.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",36
+http://stream.strba.sk:1935/strba/VYHLAD_NOVESTRB.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",37
+http://stream.profi-net.sk:1935/tmr/STREAM39.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",38
+http://stream.strba.sk:1935/strba/VYHLAD_NAMESTIE.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",4
+http://stream.kukaj.se/stream/4/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",7
+http://stream.kukaj.se/stream/7/video.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Beach Cam
+https://59b69eab8875b.streamlock.net/live/Beach_Cam_01.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Estes Park
+http://cdn.estesparkwebcams.com/prospect3/index.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Kure Beach
+http://5a5f765a4fcc2.streamlock.net:1935/live/kbstreet.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Myrtle Beach Cam
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-beach.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Myrtle Beach Cam 2
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-volleyball.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Schooners Beach Cam
+http://5ed7b8fd7bf40.streamlock.net:1935/schoonersbeachHDCam/schbeach/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Southport
+http://5a5f765a4fcc2.streamlock.net:1935/live/spp.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Southport 2
+http://5a5f765a4fcc2.streamlock.net:1935/live/fishy.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Surf city
+http://5a5f765a4fcc2.streamlock.net:1935/live/sciga.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Warm Winds
+http://5c864aa99ee04.streamlock.net:1935/surfcam/live.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Выдры
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Otters.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Канада
+http://5ddd47d64e730.streamlock.net:1935/ospreycam/ospreycam.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Кормушка
+http://live.idnes.cz/slow/krmitkousa/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Пингвины 2
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Penguins.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Рифы
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Secret-Reef.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Совка
+https://live.hdontap.com/hls/hosbdvr5/ty-mayo_eastern-screech-owl.stream/playlist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",100
+http://ibb-media2.ibb.gov.tr:1935/live/1029.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",102
+http://ibb-media2.ibb.gov.tr:1935/live/1033.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",103
+http://ibb-media2.ibb.gov.tr:1935/live/1031.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",104
+http://ibb-media2.ibb.gov.tr:1935/live/1032.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",105
+http://ibb-media2.ibb.gov.tr:1935/live/1034.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",110
+http://212.156.98.150:1936/Kamera/Stadyum.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",111
+http://212.156.98.150:1936/Kamera/Meydan.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",91
+http://ibb-media2.ibb.gov.tr:1935/live/1020.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",92
+http://ibb-media2.ibb.gov.tr:1935/live/1021.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",95
+http://ibb-media2.ibb.gov.tr:1935/live/1024.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",96
+http://ibb-media2.ibb.gov.tr:1935/live/1025.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",98
+http://ibb-media2.ibb.gov.tr:1935/live/1027.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Украина 🇺🇦",Мирное 2
+http://flu.ttk.mx:9090/SportMirnoe2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Украина 🇺🇦",Мирное 3
+http://flu.ttk.mx:9090/CamBelova12a/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Франция 🇫🇷",Париж  6
+https://live.viewsurf.com/liveedge/pariscam5_1_1.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",10
+http://31.47.96.14:80/hls/roznov.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",10
+http://31.47.96.14:80/hls/eroplan.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Аэропорт
+http://live.idnes.cz/slow/planespotting/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 1
+http://212.111.1.7:1937/vlmcam01/vlmcam01.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 2
+http://212.111.1.7:1937/vlmcam02/vlmcam02.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 3
+http://212.111.1.7:1937/vlmcam03/vlmcam03.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 4
+http://212.111.1.7:1937/vlmcam04/vlmcam04.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 5
+http://212.111.1.7:1937/vlmcam05/vlmcam05.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Ж/д вокзал Вршовице
+http://live.idnes.cz/slow/vrsovice/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Ж/д вокзал Яромерж
+http://live.idnes.cz/slow/jaromer/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Ж/д королевство
+http://live.idnes.cz/slow/kralovstvizeleznic/playlist.m3u8
+#EXTINF:-1 group-title="Эстония 🇪🇪󠁧󠁢󠁳󠁣󠁴󠁿",Талин (4K)
+http://83.166.53.184:8080/index.m3u8
+#EXTINF:-1 group-title="Эстония 🇪🇪󠁧󠁢󠁳󠁣󠁴󠁿",Талин 1
+http://stream02.vikingsecurity.ee:1935/otsep11/cam9108/playlist.m3u8
+#EXTINF:-1 group-title="Австрия  🇦🇹",Австрия - Saalbach TV
+https://livestream.saalbach.com/SaalbachTV/SaalbachTV_LiveStream.stream/playlist.m3u8
+#EXTINF:-1 group-title="Бразилия 🇧🇷",Бразилия 1
+http://cameras.interaviation.com.br/camera01/interaviation1.m3u8
+#EXTINF:-1 group-title="Бразилия 🇧🇷",Бразилия 2
+http://cameras.interaviation.com.br/camera02/interaviation2.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Abergynolwyn
+http://maybach.railcam.co.uk/Abergynolwyn_68473/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Bishops Lydeard Station
+http://maybach.railcam.co.uk:80/BishopsLydeard_59234/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Blue Anchor Station
+http://maybach.railcam.co.uk:80/BlueAnchor_68938/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Buckfastleigh
+http://maybach.railcam.co.uk/Buckfastleigh_68389/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Corfe Station
+http://maybach.railcam.co.uk:80/Corfe_14435/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Cramlington
+https://maybach.railcam.co.uk/Cramlington_54382/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crewe
+https://maybach.railcam.co.uk/Crewe2_16754/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crewe 2
+https://paxman.railcam.co.uk/Crewe3_13496/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crowcombe
+https://maybach.railcam.co.uk/Crowcombe_72940/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Crowcombe Station
+http://maybach.railcam.co.uk/Crowcombe_72940/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Dawlish
+http://camsecure.co/HLS/dawlish.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Dawlish
+https://camsecure.co/HLS/dawlish.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Flitwick
+https://maybach.railcam.co.uk/Flitwick_99123/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Glyndyfrdwy
+http://maybach.railcam.co.uk/Glyndyfrdwy_389573/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Groom bridge
+http://maybach.railcam.co.uk/Groombridge_20182/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Harlyn
+https://cams.cdn-surfline.com/cdn-int/uk-harlyn/chunklist.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Hebden
+https://maybach.railcam.co.uk/Hebden_41043/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Hensall
+https://maybach.railcam.co.uk/Hensall_12532/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Kidderminster 2
+http://89.16.164.68:80/SVR-Kidderminster-C2_094871/index.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Minehead Station
+http://maybach.railcam.co.uk:80/Minehead_05286/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Orton Mere
+http://maybach.railcam.co.uk/NVR-Orton-Mere_39273/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Ribblehead
+https://paxman.railcam.co.uk/Ribblehead_Viaduct/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Sagress Holidays
+http://camsecure.co/HLS/sagressholidays.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Salcombe
+http://camsecure.co/HLS/salcombeyc.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Salcombe
+https://camsecure.co/HLS/salcombeyc.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Shrewsbury
+https://paxman.railcam.co.uk/Shrewsbury_10933/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Swanage Station
+http://maybach.railcam.co.uk:80/Swanage_43965/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Torquay
+http://camsecure.co/HLS/boatq1.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Torquay
+https://camsecure.co/HLS/boatq.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Wansford
+http://paxman.railcam.co.uk/NVR-Wansford_83969/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Weather
+http://89.16.164.69/weather/index.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Weather
+http://89.16.164.69/weather/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Westward
+http://camsecure.co/HLS/westho.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Westward
+https://camsecure.co/HLS/westho.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Williton Station
+http://maybach.railcam.co.uk:80/Williton1_17337/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Великобритания 🇬🇧",Williton Station 2
+http://maybach.railcam.co.uk/Williton2_84721/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Binz 1
+http://cam01.binz-kabel.de/cam1/960.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Binz 2
+http://cam01.binz-kabel.de/cam2/960.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Groemitz
+http://osltv.stream24.net/osltv1/_definst_/mp4:groemitz.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Sokol 4
+http://tdt.shmhost.net/falke4/livestream.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Vogel
+http://vogelkamera2.dyndns.tv/hls/live.stream.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург
+http://stream-5gw.1000eyes.de/cupertino/hamDDFB28.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург 2
+http://stream-5gw.1000eyes.de/cupertino/hamDDFBCE.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург 3
+http://stream-5gw.1000eyes.de/cupertino/hamDDD79C.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Гамбург 4
+http://stream-5gw.1000eyes.de/cupertino/hamDD9CCF.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 2
+http://stream-5gw.1000eyes.de:1935/cupertino/dus5abb.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 3
+http://stream-5gw.1000eyes.de/cupertino/dusfcae.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 4
+http://stream-5gw.1000eyes.de/cupertino/dus1ba9.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Дюссельдорфа 5
+http://stream-5gw.1000eyes.de:1935/cupertino/dused0c.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Кельн/Бонн 1
+http://stream-5gw.1000eyes.de/cupertino/cgn06B1E8.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Кельн/Бонн 2
+http://stream-5gw.1000eyes.de/cupertino/cgn2C70DD.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Аэропорт Кельн/Бонн 3
+http://stream-5gw.1000eyes.de/cupertino/cgn4463E1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Германия 🇩🇪",Германия 4
+http://tdt.shmhost.net/geist/livestream.m3u8
+#EXTINF:-1 group-title="Израиль 🇮🇱",Израиль - Стена Плача 2
+https://cdn.cast-tv.com/23595/Live_Kotel1_ABR/23595/Live_Kotel1_4K_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Израиль 🇮🇱",Израиль - Стена Плача 3
+https://cdn.cast-tv.com/23595/Live_Kotel2_ABR/23595/Live_Kotel2_4K_1080p/playlist.m3u8
+#EXTINF:-1 group-title="Испания 🇪🇸",Испания 9
+https://5b8d2cbe62ad6.streamlock.net/live/spanje.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Италия 🇮🇹",Италия 8
+https://kadath.ivotv.it/reteivo/aviocam1/chunks.m3u8
+#EXTINF:-1 group-title="Казахстан 🇰🇿",Нур-Султан - ТРЦ Хан Шатыр
+http://92.46.108.21:1934/rtplive/_definst_/camera1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Казахстан 🇰🇿",Нур-Султан - ТРЦ Хан Шатыр 2
+http://92.46.108.21:1934/rtplive/_definst_/camera2.stream/playlist.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 10
+https://camera.ihlas.kg/stream/cam15/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 12
+https://camera.ihlas.kg/stream/cam12/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 2
+http://213.145.131.243/cam2/stream.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 3
+https://camera.ihlas.kg/stream/cam13/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 4
+https://camera.ihlas.kg/stream/cam14/index.m3u8
+#EXTINF:-1 group-title="Киргизия 🇰🇬",Бишкек 7
+https://camera.ihlas.kg/stream/cam5/index.m3u8
+#EXTINF:-1 group-title="Литва 🇱🇹",Игналина
+http://ignet.lt:8888/live/test/index.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",1
+http://streaming1.neotel.net.mk:8080/hls/gradsko_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",3
+http://streaming1.neotel.net.mk:8080/hls/gevgelija_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",3
+http://streaming1.neotel.net.mk:8080/hls/tetovo_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",4
+http://streaming1.neotel.net.mk:8080/hls/zelino_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",5
+http://streaming1.neotel.net.mk:8080/hls/demir_kapija_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",6
+http://streaming1.neotel.net.mk:8080/hls/medzitlija.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",7
+http://streaming1.neotel.net.mk:8080/hls/glumovo_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",7
+http://streaming1.neotel.net.mk:8080/hls/gradsko_1.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",8
+http://streaming1.neotel.net.mk:8080/hls/demir_kapija_2.m3u8
+#EXTINF:-1 group-title="Македония 🇲🇰",8
+http://streaming1.neotel.net.mk:8080/hls/gevgelija_1.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",1
+http://5b8d2cbe62ad6.streamlock.net:1935/live/eernewoude.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",10
+https://5d881567b7568.streamlock.net/live/Slechtvalk1Buiten.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",13
+https://5d881567b7568.streamlock.net/live/Torenvalk3.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",14
+https://5d881567b7568.streamlock.net/live/Kerkuil1Buiten.stream/playlist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",17
+https://5b8d2cbe62ad6.streamlock.net/live/vlissingen4.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",3
+https://5d881567b7568.streamlock.net/live/Steenuil2Binnen.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",4
+http://58c2eaf76046f.streamlock.net:1935/depiraat/livestream.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Нидерланды 🇳🇱",4
+https://58c2eaf76046f.streamlock.net/depiraat/livestream.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",2
+http://stream.elblag.net:18080/kim/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",4
+https://stream.mazury24.eu/mosir-elblag/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",7
+http://k-rz.pl/HLS/pomnik.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",10
+https://stream.arkomnet.eu/TSMetalWG/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",11
+https://stream.arkomnet.eu/cisiec/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",14
+http://stream.elblag.net:18080/mosir/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",15
+https://stream.arkomnet.eu/ciecina/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",16
+https://stream.arkomnet.eu/zabnica/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",17
+https://stream.arkomnet.eu/juszczyna/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",18
+https://stream.arkomnet.eu/wgjaz/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",28
+http://live.kamera24.pl/umolawa/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",35
+https://stream.arkomnet.eu/bacowka_gawel/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Lipowa
+http://91.224.104.112:8181/lipowa/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Rysianka
+https://mcam.xyz/rysianka2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Rysianka
+http://91.224.104.112:80/rysianka2/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Slowik Ski
+http://91.224.104.112:8181/xxx_wyciag_II/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Slowik Ski 2
+http://91.224.104.112/xxx_wyciag_III/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Ujsoly
+http://91.224.104.112:80/ujsoly/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Widok
+http://91.224.104.112:80/wgwidok/index.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Аэропорт 10
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek2.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Аэропорт 11
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek1.m3u8
+#EXTINF:-1 group-title="Польша 🇵🇱",Аэропорт 9
+https://cdn-3-go.toya.net.pl/kamery/lodz_lublinek3.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 1
+http://abkvideo1.orionnet.online/cam796/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 10
+http://abkvideo1.orionnet.online/cam805/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 11
+http://abkvideo1.orionnet.online/cam923/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 12
+http://abkvideo1.orionnet.online/cam924/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 13
+http://abkvideo1.orionnet.online/cam925/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 14
+http://abkvideo1.orionnet.online/cam926/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 15
+http://abkvideo1.orionnet.online/cam941/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 16
+http://abkvideo1.orionnet.online/cam1553/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 17
+http://abkvideo1.orionnet.online/cam1554/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 18
+http://abkvideo1.orionnet.online/cam2938/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 19
+http://abkvideo1.orionnet.online/cam2939/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 2
+http://abkvideo1.orionnet.online/cam797/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 3
+http://abkvideo1.orionnet.online/cam798/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 4
+http://abkvideo1.orionnet.online/cam799/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 5
+http://abkvideo1.orionnet.online/cam800/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 6
+http://abkvideo1.orionnet.online/cam802/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 7
+http://abkvideo1.orionnet.online/cam801/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 8
+http://abkvideo1.orionnet.online/cam803/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Абакан 9
+http://abkvideo1.orionnet.online/cam804/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 2
+http://murmansk-online.ru:8080/apatity_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 3
+http://murmansk-online.ru:8080/apatity_fontan/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 4
+http://murmansk-online.ru:8080/apatity_zal1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 5
+http://murmansk-online.ru:8080/apatity_zal/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 5
+http://murmansk-online.ru:8080/apatity_perekr1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Апатиты 6
+http://murmansk-online.ru:8080/apatity_geologov/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 3
+http://bm.isc.irk.ru:8085/hls/st3.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 4
+http://bm.isc.irk.ru:8085/hls/st4.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 5
+http://bm.isc.irk.ru:8085/hls/st5.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 6
+http://bm.isc.irk.ru:8085/hls/st6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 7
+http://bm.isc.irk.ru:8085/hls/st7.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 8
+http://bm.isc.irk.ru:8085/hls/st8.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 10
+http://bm.isc.irk.ru:8085/hls/st12.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Байкальский Музей 11
+http://bm.isc.irk.ru:8085/hls/st13.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 1
+http://irkvideo1.orionnet.online/cam2476/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 2
+http://irkvideo1.orionnet.online/cam2445/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 3
+http://irkvideo1.orionnet.online/cam2888/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 4
+http://irkvideo1.orionnet.online/cam2889/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Братск 5
+http://irkvideo1.orionnet.online/cam5063/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 1
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel1/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 2
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel2/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 3
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel4/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 4
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel5/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Бузулук 5
+https://live3-orsk.cdnvideo.ru/orsk-rtsp/channel3/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 1
+https://camera.mxc.ru/hls/cam92/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 2
+https://camera.mxc.ru/hls/cam91/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 3
+https://camera.mxc.ru/hls/cam93/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 4
+https://camera.mxc.ru/hls/cam95/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 5
+https://camera.mxc.ru/hls/cam94/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 6
+https://camera.mxc.ru/hls/cam96/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 7
+https://camera.mxc.ru/hls/cam97/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 8
+https://camera.mxc.ru/hls/cam98/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 9
+https://camera.mxc.ru/hls/cam99/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 10
+https://camera.mxc.ru/hls/cam101/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 11
+https://camera.mxc.ru/hls/cam100/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Великий Новгород 12
+https://camera.mxc.ru/hls/cam102/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 1
+http://city.vtvn.ru:88/hls_65_4/stream_65_4.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 10
+http://city.vtvn.ru:88/hls_65_13/stream_65_13.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 11
+http://city.vtvn.ru:88/hls_65_14/stream_65_14.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 12
+http://city.vtvn.ru:88/hls_65_15/stream_65_15.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 13
+http://city.vtvn.ru:88/hls_65_16/stream_65_16.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 14
+http://city.vtvn.ru:88/hls_65_17/stream_65_17.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 15
+http://city.vtvn.ru:88/hls_65_19/stream_65_19.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 16
+http://city.vtvn.ru:88/hls_65_20/stream_65_20.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 17
+http://city.vtvn.ru:88/hls_65_21/stream_65_21.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 18
+http://city.vtvn.ru:88/hls_65_22/stream_65_22.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 19
+http://city.vtvn.ru:88/hls_65_24/stream_65_24.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 2
+http://city.vtvn.ru:88/hls_65_5/stream_65_5.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 20
+http://city.vtvn.ru:88/hls_65_25/stream_65_25.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 21
+http://city.vtvn.ru:88/hls_65_26/stream_65_26.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 22
+http://city.vtvn.ru:88/hls_65_27/stream_65_27.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 25
+http://city.vtvn.ru:88/hls_65_31/stream_65_31.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 26
+http://city.vtvn.ru:88/hls_65_30/stream_65_30.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 27
+http://city.vtvn.ru:88/hls_65_32/stream_65_32.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 28
+http://city.vtvn.ru:88/hls_65_34/stream_65_34.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 29
+http://city.vtvn.ru:88/hls_65_35/stream_65_35.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 3
+http://city.vtvn.ru:88/hls_65_6/stream_65_6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 30
+http://city.vtvn.ru:88/hls_65_36/stream_65_36.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 31
+http://city.vtvn.ru:88/hls_65_129/stream_65_129.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 31
+http://city.vtvn.ru:88/hls_65_131/stream_65_131.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 33
+http://city.vtvn.ru:88/hls_65_130/stream_65_130.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 36
+http://city.vtvn.ru:88/hls_65_135/stream_65_135.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 37
+http://city.vtvn.ru:88/hls_65_141/stream_65_141.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 38
+http://city.vtvn.ru:88/hls_65_142/stream_65_142.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 39
+http://city.vtvn.ru:88/hls_65_190/stream_65_190.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 40
+http://city.vtvn.ru:88/hls_65_191/stream_65_191.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 41
+http://city.vtvn.ru:88/hls_65_192/stream_65_192.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 45
+http://city.vtvn.ru:88/hls_65_197/stream_65_197.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 6
+http://city.vtvn.ru:88/hls_65_9/stream_65_9.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Врангель 9
+http://city.vtvn.ru:88/hls_65_12/stream_65_12.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 1
+http://gaj-pobeda.camsh.gts.tv/hls/gaj-voichenko.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 4
+http://gaj-krug.camsh.gts.tv/hls/gaj-krug.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 4
+http://gaj-pobeda.camsh.gts.tv/hls/gaj-pobeda.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Гай 5
+http://gaj-tanki.camsh.gts.tv/hls/gaj-tanki.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Глазов 1
+http://91.210.192.74:8081/hls/8039/1b21ce36ef884d0521b0/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Глазов 2
+http://91.210.192.74:8081/hls/192502/96005cb302ad71f01749/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Глазов 3
+http://91.210.192.74:8081/hls/340/46c4cd4aae2a82b0f44f/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Евпатория 15
+http://185.26.218.199:8082/Centr-112/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 3
+http://195.110.52.71/cam3/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 4
+http://195.110.52.71/cam5/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 7
+http://195.110.52.71/cam8/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ейск 8
+http://195.110.52.71/cam9/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 1
+http://31.131.80.2:8080/d16c8e89-0ca1-4c5c-ad84-f657f93fb5ef/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 2
+http://31.131.80.2:8080/a502c4d9-d320-4007-a03a-95158cd0ff34/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 3
+http://31.131.80.2:8080/Polevskoj.Karla.Marksa.6a-b863fadf8b/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 4
+http://31.131.80.2:8080/Polevskoj.2mkr-36bb48610c/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург 5
+http://31.131.80.2:8080/7e7cb479-4f36-4ebf-9177-f1fea1050d8d/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Екатеринбург_Верхняя Пышма 3
+http://31.131.80.2:8080/c6375ebf-9804-47e6-983a-97711a213ced/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 1
+http://streamer-01.kamensktel.ru:8080/hls/382301/ad821cf32826a18dd60f/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 2
+http://78.139.78.106:8080/hls/3849/30aef21385b0c2fe006e/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 3
+http://78.139.78.106:8080/hls/3674/3816e1b1e92deed01a13/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 5
+http://78.139.78.106:8080/hls/3851/f45c989e7fb7abfd9ad8/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 6
+http://78.139.78.106:8080/hls/3845/8216a419a83adc0fc9bd/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 7
+http://78.139.78.106:8080/hls/3652/dbe4fdd4c5d98cb5b638/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 8
+http://78.139.78.106:8080/hls/3655/052d803f907e20ef8cc4/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 9
+http://78.139.78.106:8080/hls/135843/9e5677c0857f6c121371/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Каменск-Уральский 10
+http://78.139.78.106:8080/hls/3668/8dbe225c7c43210946a9/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 1
+http://cdn.universmotri.ru/ipcam/cam34.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 2
+http://cdn.universmotri.ru/ipcam/cam37.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 3
+http://cdn.universmotri.ru/ipcam/cam32.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Казань 4
+http://cdn.universmotri.ru/ipcam/cam36.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 1
+http://flussonic.king-online.ru/camera01/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 2
+http://flussonic.king-online.ru/camera02/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 3
+http://flussonic.king-online.ru/camera04/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кингисепп 4
+http://flussonic.king-online.ru/camera07/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 1
+https://flussonic.kirzhachtelecom.ru/Bolnica/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 2
+https://flussonic.kirzhachtelecom.ru/Selevanovo/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 3
+https://flussonic.kirzhachtelecom.ru/alenino01/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 4
+https://flussonic.kirzhachtelecom.ru/avtomir/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 5
+https://flussonic.kirzhachtelecom.ru/zareche/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Киржач 7
+https://flussonic.kirzhachtelecom.ru/alenino02/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск - Бобровый Лог 1
+http://62.213.36.148:1935/live/kkd2-bot.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск - Бобровый Лог 3
+http://62.213.36.148:1935/live/kkd1-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск - Бобровый Лог 4
+http://62.213.36.148:1935/live/kkd2-top.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск 14
+http://irkvideo1.orionnet.online/cam2893/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Красноярск 15
+http://irkvideo1.orionnet.online/cam3042/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 1
+http://85.208.223.248:8081/l12/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 2
+http://85.208.223.248:8081/st7/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 3
+http://85.208.223.248:8081/16a/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 4
+http://85.208.223.248:8081/gbd/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 6
+http://85.208.223.248:8081/sv4/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Кушва 8
+http://85.208.223.248:8081/ps/mystream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Минусинск 1
+http://abkvideo1.orionnet.online/cam5042/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Минусинск 2
+http://abkvideo1.orionnet.online/cam1481/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 1
+http://193.106.94.142:8080/shkola2-1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 10
+http://193.106.94.142:8080/shkola2-7/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 11
+http://193.106.94.142:8080/shkola2-8/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 12
+http://193.106.94.142:8080/shkola2-9/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 13
+http://193.106.94.142:8080/shkola2-10/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 2
+http://193.106.94.142:8080/shkola2-11/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 3
+http://193.106.94.142:8080/shkola2-12/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 4
+http://193.106.94.142:8080/shkola2-13/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 5
+http://193.106.94.142:8080/shkola2-14/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 6
+http://193.106.94.142:8080/shkola2-2/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 7
+http://193.106.94.142:8080/shkola2-4/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 8
+http://193.106.94.142:8080/shkola2-5/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва - ШКОЛА 9
+http://193.106.94.142:8080/shkola2-6/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 1
+http://57820f09e94a7.streamlock.net/live/Metropolia3.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 11
+http://553dc34944e34.streamlock.net/ingrad/Tumensky3.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 14
+http://cameras.inetcom.ru/hls/camera12_3.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 15
+http://cameras.inetcom.ru/hls/camera12_4.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 16
+http://cameras.inetcom.ru/hls/camera12_5.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 17
+http://cameras.inetcom.ru/hls/camera12_6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 18
+http://cameras.inetcom.ru/hls/camera12_7.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 19
+http://cameras.inetcom.ru/hls/camera12_8.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 20
+http://cameras.inetcom.ru/hls/camera12_10.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 21
+http://cameras.inetcom.ru/hls/camera12_11.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 22
+http://cameras.inetcom.ru/hls/camera12_13.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 24
+http://57820f09e94a7.streamlock.net/live/Setun.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 3
+http://57820f09e94a7.streamlock.net/live/Vidnoe7.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 30
+http://57820f09e94a7.streamlock.net/live/Metropolia1.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 5
+http://57820f09e94a7.streamlock.net/live/Vidnoe4.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 6
+http://57820f09e94a7.streamlock.net/live/Metropolia2.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 7
+http://cameras.inetcom.ru/hls/camera12_1.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Москва 8
+http://cameras.inetcom.ru/hls/camera12_2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мурманск 5
+http://murmansk-online.ru:8080/nstar/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 1
+http://cam.indikom.ru/1/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 10
+http://cam.indikom.ru/12/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 12
+http://cam.indikom.ru/14/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 13
+http://cam.indikom.ru/15/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 14
+http://cam.indikom.ru/16/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 16
+http://cam.indikom.ru/23/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 18
+http://cam.indikom.ru/26/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 2
+http://cam.indikom.ru/2/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 20
+http://cam.indikom.ru/28/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 21
+http://cam.indikom.ru/29/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 22
+http://cam.indikom.ru/32/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 26
+http://cam.indikom.ru/37/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 28
+http://cam.indikom.ru/40/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 29
+http://cam.indikom.ru/42/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 3
+http://cam.indikom.ru/3/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 36
+http://cam.indikom.ru/53/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 37
+http://cam.indikom.ru/54/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 38
+http://cam.indikom.ru/55/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 39
+http://cam.indikom.ru/56/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 40
+http://cam.indikom.ru/57/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 41
+http://cam.indikom.ru/58/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 43
+http://cam.indikom.ru/59/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 45
+http://cam.indikom.ru/62/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 46
+http://cam.indikom.ru/63/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 47
+http://cam.indikom.ru/64/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 48
+http://cam.indikom.ru/65/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 5
+http://cam.indikom.ru/5/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 6
+http://cam.indikom.ru/6/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Мытищи 8
+http://cam.indikom.ru/10/hls/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 1
+http://cam.sibmf.ru:8081/hls/123684/1157313fa8717cdda7cb/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 2
+http://cam.sibmf.ru:8081/hls/122754/1d882e4eef0d5b7dad13/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 4
+https://cam.sibmf.ru:18080/hls/122757/bde5deadb3cb8b77bb34/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Назарово 5
+http://91.211.56.203:8081/sibmf/sport/chunks.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 1
+http://city.vtvn.ru:88/hls_65_131/stream_65_131.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 2
+http://city.vtvn.ru:88/hls_65_142/stream_65_142.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 3
+http://city.vtvn.ru:88/hls_65_135/stream_65_135.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 7
+http://city.vtvn.ru:88/hls_65_141/stream_65_141.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Находка 8
+http://city.vtvn.ru:88/hls_65_129/stream_65_129.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Озерск 4
+https://ozersk.fpst.ru:18080/hls/210/e8d065fb217ef9ba6128/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Озерск 6
+https://ozersk.fpst.ru:18080/hls/208/e0f4564a272570b23bd9/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 1
+http://kljuch.camsh.orsk.ru/hls/kljuch.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 10
+http://vasnetcova.camsh.orsk.ru/hls/vasnetcova.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 13
+http://komsomolskaya.camsh.orsk.ru/hls/komsomolskaya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 16
+http://televyshka.camsh.orsk.ru/hls/televyshka.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 17
+http://vizazh.camsh.orsk.ru/hls/vizazh.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 18
+http://lenkom.camsh.orsk.ru/hls/lenkom.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 19
+http://tagilskaya.camsh.orsk.ru/hls/tagilskaya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 21
+http://camsh.orsk.ru/hls/banya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 22
+http://central-park.camsh.orsk.ru/hls/central-park.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 23
+http://avangard2.camsh.orsk.ru/hls/avangard2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 3
+http://avangard.camsh.orsk.ru/hls/avangard.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 4
+http://suvorova.camsh.orsk.ru/hls/suvorova.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 5
+http://mira-kramatorskaya.camsh.orsk.ru/hls/mira-kramatorskaya.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 6
+http://shevchenko2.camsh.orsk.ru/hls/shevchenko2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 7
+http://shevchenko.camsh.orsk.ru/hls/shevchenko.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Орск 8
+http://ctc.camsh.orsk.ru/hls/ctc.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Остафьево 1
+http://stream.ostafyevomuseum.ru/cam2/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Остафьево 2
+http://stream.ostafyevomuseum.ru/cam1/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Парк Поспелова
+http://hls.kts42.ru:45125/pospelova/tracks-v1/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Санкт-Петербург 3
+http://crm.eid.spb.ru/streams2/kudrovosadik/s.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Санкт-Петербург 4
+http://crm.eid.spb.ru/streams2/kudrovo4/s.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Санкт-Петербург 6
+http://crm.eid.spb.ru/streams2/kudrovo1/s.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 1
+http://hls.all-sbor.net/hls/cam1/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 2
+http://hls.all-sbor.net/hls/cam3/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 3
+http://hls.all-sbor.net/hls/cam4/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 4
+http://hls.all-sbor.net/hls/cam5/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 5
+http://hls.all-sbor.net/hls/cam7/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 6
+http://hls.all-sbor.net/hls/cam8/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сосновый Бор 7
+http://hls.all-sbor.net/hls/cam9/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сочи -  Адлер
+https://fl.tvintel.info:8443/mix-avtomobilist-ptz/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Сочи -  Альпийская 27 Горы
+https://fl.tvintel.info:8443/mix-alpiyskaya27/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 1
+http://stream.telko.ru/Rogog17_Cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 10
+http://stream.telko.ru/Tuhach_30_5_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 11
+http://stream.telko.ru/Tuhach_26_2_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 13
+http://stream.telko.ru/Tuhach_26_3_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 14
+http://stream.telko.ru/Tuhach_26_3_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 15
+http://stream.telko.ru/Tuhach_26_4_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 16
+http://stream.telko.ru/Tuhach_30_5_cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 17
+http://stream.telko.ru/Tuhach_30_2_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 18
+http://stream.telko.ru/Tuhach_30_1_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 19
+http://stream.telko.ru/Tuhach_26_2_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 2
+http://stream.telko.ru/Rogog17_Cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 20
+http://stream.telko.ru/Tuhach_30_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 21
+http://stream.telko.ru/Tuhach_26_4_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 22
+http://stream.telko.ru/Tuhach_28_9_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 23
+http://stream.telko.ru/Tuhach_28_9_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 3
+http://stream.telko.ru/Rogog17_Cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 4
+http://stream.telko.ru/rollerpark_cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 6
+http://stream.telko.ru/rollerpark_cam3/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 7
+http://stream.telko.ru/Tuhach_30_12_cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 8
+http://stream.telko.ru/Tuh30_6cam1/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ставрополь 9
+http://stream.telko.ru/Tuh30_6cam2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тихорецк 1
+http://stream.ttnet.ru/cam_rst.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тихорецк 3
+http://stream.ttnet.ru/cam_rr.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тольятти 1
+https://webcamsbuildpool.tltsu.ru/cam0/cam0.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тольятти 2
+https://webcamsbuildpool.tltsu.ru/cam1/cam1.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Перекресток пр Ленина
+http://cdn08.vtomske.ru/hls/stream1.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Площадь Южная
+http://cdn08.vtomske.ru/hls/stream6.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Река Томь
+http://cdn08.vtomske.ru/hls/stream9.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Томск - Река Томь 2
+http://cdn08.vtomske.ru/hls/stream2.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 1
+http://tv.t-tk.ru/ostanovka_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 1
+http://tv.t-tk.ru/cam_vokzal/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 13
+http://tv.t-tk.ru/atrium2/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 14
+http://tv.t-tk.ru/1412/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 15
+http://tv.t-tk.ru/lenina_2/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 2
+http://tv.t-tk.ru/cam_fontan_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 3
+http://tv.t-tk.ru/lenina_128/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 4
+http://tv.t-tk.ru/cam_mn_yasla/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 5
+http://tv.t-tk.ru/1413/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун 8
+http://tv.t-tk.ru/cam_gimnaziya_stek/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Тулун-ул.Ленина.Центр
+http://tv.t-tk.ru/cam_ul_lenina/index.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 1
+http://stream.trafjam.ru/cam3_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 2
+http://stream.trafjam.ru/cam6_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 4
+http://stream.trafjam.ru/cam11_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Улан-Удэ 5
+http://stream.trafjam.ru/cam8_site/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 1
+http://cc-stream-01.uilim.ru/cam-dk-najmusina/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 2
+http://cc-stream-01.uilim.ru/cam-dominion/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 3
+http://cc-stream-01.uilim.ru/cam-naymushina-2b/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 4
+http://cc-stream-01.uilim.ru/cam-mira-68/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 5
+http://cc-stream-01.uilim.ru/cam-mira-17-obzornaa/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 6
+https://cc-stream-01.uilim.ru/cam-dimitrova-13/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 7
+https://cc-stream-01.uilim.ru/cam-40-let-pobedy-9/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 8
+https://cc-stream-01.uilim.ru/cam-dom-torgovli/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 1
+https://restreamer.simdev.ru/ab4b9ca61a3e8709/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 11
+https://restreamer.simdev.ru/f9548feafb6c86a8/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 12
+https://restreamer.simdev.ru/6bd3e3c450f87571/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 13
+https://restreamer.simdev.ru/284b7c0c38454d0a/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Ульяновск 8
+https://restreamer.simdev.ru/11e2cb5477c865dd/stream.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усинск 1
+http://dvr.usinsknet.ru:8081/hls/719/6e03633449373fdf614c/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усинск 2
+http://dvr.usinsknet.ru:8081/hls/611/fcd213f04a80a7bab226/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усинск 3
+http://dvr.usinsknet.ru:8081/hls/716/eb2c2d5b05e93ba125ef/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 1
+http://cc-stream-01.uilim.ru/cam-dk-najmusina/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 2
+http://cc-stream-01.uilim.ru/cam-dominion/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 3
+http://cc-stream-01.uilim.ru/cam-naymushina-2b/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 4
+http://cc-stream-01.uilim.ru/cam-mira-68/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 5
+http://cc-stream-01.uilim.ru/cam-mira-17-obzornaa/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 6
+https://cc-stream-01.uilim.ru/cam-dimitrova-13/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 7
+https://cc-stream-01.uilim.ru/cam-40-let-pobedy-9/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Усть-Илимск 8
+https://cc-stream-01.uilim.ru/cam-dom-torgovli/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 1
+http://live.cmirit.ru:1935/live/rvi4_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 11
+http://live.cmirit.ru:1935/live/kolhryn_640x360.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 13
+http://live.cmirit.ru:1935/live/smart2_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 15
+http://live.cmirit.ru:1935/live/smart12_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 16
+http://live.cmirit.ru:1935/live/axis5_1280x720.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 18
+http://live.cmirit.ru:1935/live/rvi2_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 2
+http://live.cmirit.ru:1935/live/smart1_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 4
+http://live.cmirit.ru:1935/live/smart3_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 5
+http://live.cmirit.ru:1935/live/smart10_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 6
+http://live.cmirit.ru:1935/live/rvi1_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Череповец 7
+http://live.cmirit.ru:1935/live/rvi3_1920x1080.stream/playlist.m3u8
+#EXTINF:-1 group-title="Россия 🇷🇺",Шарыпово
+http://91.211.56.203:8081/sibmf/sharipovo/chunks.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",1
+http://media.ercis.ro:9999/decanatbacau11/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",10
+http://media.ercis.ro:9999/roman/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",11
+http://media.ercis.ro:9999/raducaneni1/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",2
+http://media.ercis.ro:9999/solonetunou1/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",4
+http://media.ercis.ro:9999/cacica/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",5
+http://media.ercis.ro:9999/halaucesti/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",6
+http://media.ercis.ro:9999/gher/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",7
+http://media.ercis.ro:9999/iasisfanton/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",8
+http://media.ercis.ro:9999/iasicatedrala/playlist.m3u8
+#EXTINF:-1 group-title="Румыния 🇷🇴",9
+http://media.ercis.ro:9999/amdis/playlist.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 1
+https://streamer.devnet.rs/hls/trgrepublike.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 11
+https://streamer.devnet.rs/hls/takovska.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 12
+https://streamer.devnet.rs/hls/bogoslovija.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 13
+https://streamer.devnet.rs/hls/opstinanbg.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 14
+https://streamer.devnet.rs/hls/genex.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 15
+https://streamer.devnet.rs/hls/zeleznicka.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 16
+https://streamer.devnet.rs/hls/despotastefana.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 17
+https://streamer.devnet.rs/hls/vuk.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 2
+https://streamer.devnet.rs/hls/gazela.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 3
+https://streamer.devnet.rs/hls/pancevac.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 4
+https://streamer.devnet.rs/hls/ada.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 5
+https://streamer.devnet.rs/hls/pupina.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 6
+https://streamer.devnet.rs/hls/autokomanda.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 7
+https://streamer.devnet.rs/hls/gagarina.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 8
+https://streamer.devnet.rs/hls/slavija.m3u8
+#EXTINF:-1 group-title="Сербия 🇷🇸",Белград 9
+https://streamer.devnet.rs/hls/trgnikole.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",1
+http://stream.kukaj.se/stream/1/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",11
+http://stream.kukaj.se/stream/11/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",12
+http://stream.kukaj.se/stream/12/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",15
+http://stream.kukaj.se/stream/15/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",17
+http://stream.kukaj.se/stream/17/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",18
+http://stream.kukaj.se/stream/18/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",2
+http://stream.kukaj.se/stream/2/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",20
+http://stream.kukaj.se/stream/20/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",23
+http://stream.profi-net.sk:1935/tmr/STREAM32.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",24
+https://kukaj.profi-net.sk/live/PLAMIENKA1.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",25
+https://kukaj.profi-net.sk/live/BOCIANY_BESENOVA_4K.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",26
+https://kukaj.profi-net.sk/livetrans/KUVIK1.stream_aac/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",27
+http://stream.profi-net.sk:1935/tmr/STREAM33.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",29
+http://stream.profi-net.sk:1935/tmr/STREAM31.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",30
+http://stream.profi-net.sk:1935/tmr/STREAM43.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",32
+http://stream.profi-net.sk:1935/tmr//STREAM29.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",33
+http://kukaj.profi-net.sk:1935/live/PLAMIENKA2.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",34
+http://stream.profi-net.sk:1935/tmr/STREAM3.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",35
+http://parksnow.zivekamery.sk:1935/donovaly/DONOVALY.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",36
+http://stream.strba.sk:1935/strba/VYHLAD_NOVESTRB.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",37
+http://stream.profi-net.sk:1935/tmr/STREAM39.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",38
+http://stream.strba.sk:1935/strba/VYHLAD_NAMESTIE.stream/playlist.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",4
+http://stream.kukaj.se/stream/4/video.m3u8
+#EXTINF:-1 group-title="Словакия 🇸🇰",7
+http://stream.kukaj.se/stream/7/video.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Beach Cam
+https://59b69eab8875b.streamlock.net/live/Beach_Cam_01.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Estes Park
+http://cdn.estesparkwebcams.com/prospect3/index.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Kure Beach
+http://5a5f765a4fcc2.streamlock.net:1935/live/kbstreet.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Myrtle Beach Cam
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-beach.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Myrtle Beach Cam 2
+https://5ab0d1d85f91f.streamlock.net/Riptydz/cam-rt-volleyball.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Schooners Beach Cam
+http://5ed7b8fd7bf40.streamlock.net:1935/schoonersbeachHDCam/schbeach/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Southport
+http://5a5f765a4fcc2.streamlock.net:1935/live/spp.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Southport 2
+http://5a5f765a4fcc2.streamlock.net:1935/live/fishy.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Surf city
+http://5a5f765a4fcc2.streamlock.net:1935/live/sciga.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Warm Winds
+http://5c864aa99ee04.streamlock.net:1935/surfcam/live.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Выдры
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Otters.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Канада
+http://5ddd47d64e730.streamlock.net:1935/ospreycam/ospreycam.stream/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Кормушка
+http://live.idnes.cz/slow/krmitkousa/playlist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Пингвины 2
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Penguins.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Рифы
+https://5ad79df289937.streamlock.net/Aquarium-WebCams/Secret-Reef.stream/chunklist.m3u8
+#EXTINF:-1 group-title="США 🇺🇸",Совка
+https://live.hdontap.com/hls/hosbdvr5/ty-mayo_eastern-screech-owl.stream/playlist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",100
+http://ibb-media2.ibb.gov.tr:1935/live/1029.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",102
+http://ibb-media2.ibb.gov.tr:1935/live/1033.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",103
+http://ibb-media2.ibb.gov.tr:1935/live/1031.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",104
+http://ibb-media2.ibb.gov.tr:1935/live/1032.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",105
+http://ibb-media2.ibb.gov.tr:1935/live/1034.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",110
+http://212.156.98.150:1936/Kamera/Stadyum.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",111
+http://212.156.98.150:1936/Kamera/Meydan.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",91
+http://ibb-media2.ibb.gov.tr:1935/live/1020.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",92
+http://ibb-media2.ibb.gov.tr:1935/live/1021.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",95
+http://ibb-media2.ibb.gov.tr:1935/live/1024.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",96
+http://ibb-media2.ibb.gov.tr:1935/live/1025.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Турция 🇹🇷",98
+http://ibb-media2.ibb.gov.tr:1935/live/1027.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Украина 🇺🇦",Мирное 2
+http://flu.ttk.mx:9090/SportMirnoe2/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Украина 🇺🇦",Мирное 3
+http://flu.ttk.mx:9090/CamBelova12a/tracks-v1/mono.m3u8
+#EXTINF:-1 group-title="Франция 🇫🇷",Париж  6
+https://live.viewsurf.com/liveedge/pariscam5_1_1.stream/chunklist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",10
+http://31.47.96.14:80/hls/roznov.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",10
+http://31.47.96.14:80/hls/eroplan.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Аэропорт
+http://live.idnes.cz/slow/planespotting/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 1
+http://212.111.1.7:1937/vlmcam01/vlmcam01.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 2
+http://212.111.1.7:1937/vlmcam02/vlmcam02.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 3
+http://212.111.1.7:1937/vlmcam03/vlmcam03.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 4
+http://212.111.1.7:1937/vlmcam04/vlmcam04.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Валашске-Мезиржичи 5
+http://212.111.1.7:1937/vlmcam05/vlmcam05.stream/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Ж/д вокзал Вршовице
+http://live.idnes.cz/slow/vrsovice/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Ж/д вокзал Яромерж
+http://live.idnes.cz/slow/jaromer/playlist.m3u8
+#EXTINF:-1 group-title="Чешская Республика 🇨🇿",Ж/д королевство
+http://live.idnes.cz/slow/kralovstvizeleznic/playlist.m3u8
+#EXTINF:-1 group-title="Эстония 🇪🇪󠁧󠁢󠁳󠁣󠁴󠁿",Талин (4K)
+http://83.166.53.184:8080/index.m3u8
+#EXTINF:-1 group-title="Эстония 🇪🇪󠁧󠁢󠁳󠁣󠁴󠁿",Талин 1
+http://stream02.vikingsecurity.ee:1935/otsep11/cam9108/playlist.m3u8
